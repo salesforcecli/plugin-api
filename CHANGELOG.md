@@ -1,3 +1,9 @@
+## [2.0.31](https://github.com/salesforcecli/plugin-api/compare/2.0.30...2.0.31) (2026-11-30)
+
+### Bug Fixes
+
+- allow bodyless non-GET requests in api request rest ([6c36c61](https://github.com/salesforcecli/plugin-api/commit/6c36c61c1390179224adc8a285f06e2c79e63de6)), closes [forcedotcom/cli#3693](https://github.com/forcedotcom/cli/issues/3693)
+
 ## [2.0.30](https://github.com/salesforcecli/plugin-api/compare/2.0.29...2.0.30) (2026-11-15)
 
 ### Bug Fixes
