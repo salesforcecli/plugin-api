@@ -1,3 +1,9 @@
+## [2.0.32](https://github.com/salesforcecli/plugin-api/compare/2.0.31...2.0.32) (2026-12-01)
+
+### Bug Fixes
+
+- bump proxy-agent to v8 ([f6ff7aa](https://github.com/salesforcecli/plugin-api/commit/f6ff7aa3560fc1a41082955409f29d9d39364290))
+
 ## [2.0.31](https://github.com/salesforcecli/plugin-api/compare/2.0.30...2.0.31) (2026-11-30)
 
 ### Bug Fixes
