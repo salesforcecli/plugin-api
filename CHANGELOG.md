@@ -1,3 +1,9 @@
+## [2.0.34](https://github.com/salesforcecli/plugin-api/compare/2.0.33...2.0.34) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([e40acca](https://github.com/salesforcecli/plugin-api/commit/e40accaa7f4e69cbe1276755bc3d3778a2524257))
+
 ## [2.0.33](https://github.com/salesforcecli/plugin-api/compare/2.0.32...2.0.33) (2026-12-02)
 
 ### Bug Fixes
