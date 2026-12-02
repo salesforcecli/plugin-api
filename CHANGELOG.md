@@ -1,3 +1,9 @@
+## [2.0.33](https://github.com/salesforcecli/plugin-api/compare/2.0.32...2.0.33) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.2 ([4e95b38](https://github.com/salesforcecli/plugin-api/commit/4e95b3831731515fb0a6308dd9d5579ad5ffde7a))
+
 ## [2.0.32](https://github.com/salesforcecli/plugin-api/compare/2.0.31...2.0.32) (2026-12-01)
 
 ### Bug Fixes
