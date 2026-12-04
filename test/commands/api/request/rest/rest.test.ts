@@ -300,6 +300,21 @@ describe('rest', () => {
       expect(error.options.headers.authorization).to.equal('[REDACTED]');
     });
 
+    it('should redact DPoP proof header', () => {
+      const error = new Error('request failed') as Error & { options: { headers: Record<string, string> } };
+      error.options = {
+        headers: {
+          Authorization: 'DPoP secret123',
+          DPoP: 'eyJhbGciOiJFUzI1NiJ9.proof.sig',
+        },
+      };
+
+      redactError(error);
+
+      expect(error.options.headers.Authorization).to.equal('[REDACTED]');
+      expect(error.options.headers.DPoP).to.equal('[REDACTED]');
+    });
+
     it('should not redact non-sensitive headers', () => {
       const error = new Error('request failed') as Error & { options: { headers: Record<string, string> } };
       error.options = {

@@ -61,7 +61,7 @@ export default class Graphql extends SfCommand<ApiResponseResult> {
       agent: { https: new ProxyAgent() },
       headers: {
         ...SFDX_HTTP_HEADERS,
-        Authorization: `Bearer ${org.getConnection(apiVersion).getConnectionOptions().accessToken!}`,
+        ...org.getConnection(apiVersion).getAuthHeaders('POST', url),
       },
       body,
       throwHttpErrors: false,
