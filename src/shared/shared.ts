@@ -28,7 +28,7 @@ export function redactError(error: unknown): unknown {
     const opts = error as Error & { options?: { headers?: Record<string, unknown> } };
     if (opts.options?.headers) {
       for (const key of Object.keys(opts.options.headers)) {
-        if (key.toLowerCase() === 'authorization') {
+        if (['authorization', 'dpop'].includes(key.toLowerCase())) {
           opts.options.headers[key] = '[REDACTED]';
         }
       }

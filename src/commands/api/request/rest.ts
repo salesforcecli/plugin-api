@@ -50,7 +50,7 @@ type RawPostmanSchema = {
 
 export type PostmanSchema = {
   url: { raw: string } | string;
-  method: typeof methodOptions;
+  method: (typeof methodOptions)[number];
   description?: string;
   header: string | Array<{ key: string; value: string; disabled?: boolean; description?: string }>;
   body: RawPostmanSchema | FormDataPostmanSchema;
@@ -117,9 +117,8 @@ export class Rest extends SfCommand<ApiResponseResult> {
 
     // default the method to GET here to allow flags to override, but not hinder reading from files, rather than setting the default in the flag definition
     const method = flags.method ?? fileOptions?.method ?? 'GET';
-    // @ts-expect-error users _could_ put one of these in their file without knowing it's wrong - TS is smarter than users here :)
+    // users _could_ put an invalid method in their file without knowing it's wrong
     if (!methodOptions.includes(method)) {
-      // eslint-disable-next-line @typescript-eslint/restrict-template-expressions
       throw new SfError(`"${method}" must be one of ${methodOptions.join(', ')}`);
     }
     // body can be undefined;
@@ -155,11 +154,9 @@ export class Rest extends SfCommand<ApiResponseResult> {
       method,
       headers: {
         ...SFDX_HTTP_HEADERS,
-        Authorization: `Bearer ${
-          // we don't care about apiVersion here, just need to get the access token.
-          // eslint-disable-next-line sf-plugin/get-connection-with-version
-          org.getConnection().getConnectionOptions().accessToken!
-        }`,
+        // we don't care about apiVersion here, just need the auth headers.
+        // eslint-disable-next-line sf-plugin/get-connection-with-version
+        ...org.getConnection().getAuthHeaders(method, url),
         ...headers,
       },
       body,
