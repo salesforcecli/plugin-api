@@ -1,3 +1,9 @@
+# [2.1.0](https://github.com/salesforcecli/plugin-api/compare/2.0.37...2.1.0) (2026-12-10)
+
+### Features
+
+- use Connection.getAuthHeaders for api request auth ([7318e15](https://github.com/salesforcecli/plugin-api/commit/7318e15927973b0a37b8d16442e6fa9f14c578c7))
+
 ## [2.0.37](https://github.com/salesforcecli/plugin-api/compare/2.0.36...2.0.37) (2026-12-07)
 
 ### Bug Fixes
