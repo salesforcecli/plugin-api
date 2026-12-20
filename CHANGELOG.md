@@ -1,3 +1,9 @@
+## [2.1.1](https://github.com/salesforcecli/plugin-api/compare/2.1.0...2.1.1) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.14 to 13.0.15 ([2ec51b6](https://github.com/salesforcecli/plugin-api/commit/2ec51b625044d0e303eb9f515c88da0f5cb259f2))
+
 # [2.1.0](https://github.com/salesforcecli/plugin-api/compare/2.0.37...2.1.0) (2026-12-10)
 
 ### Features
